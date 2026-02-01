@@ -13,9 +13,9 @@ const port = process.env.PORT || 8081;
 // CONNECT DB (LOCAL)
 mongoose
   .connect(process.env.MONGODB_URL)
-  .then(() => console.log("✅ Connected MongoDB LOCAL"))
+  .then(() => console.log(" Connected MongoDB LOCAL"))
   .catch((err) => {
-    console.log("❌ Connection error:", err.message);
+    console.log(" Connection error:", err.message);
     process.exit(1);
   });
 
